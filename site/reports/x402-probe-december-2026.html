@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>What two months of probing 915 paid x402 endpoints shows | TrustScoreAgent</title>
+<meta name="description" content="Since October 17, 2026, TrustScoreAgent has probed the most-used x402 endpoints every 6 hours without paying: 915 endpoints, 452 providers, 95,513 observations. Prices, latency, networks, and how often the address an agent pays changes." />
+<link rel="canonical" href="https://trustscoreagent.com/reports/x402-probe-december-2026" />
+<meta name="theme-color" content="#0b0e14" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="What two months of probing 915 paid x402 endpoints shows" />
+<meta property="og:description" content="Prices, latency, networks, and how often the payee changes: 95,513 unpaid observations of the most-used x402 endpoints." />
+<meta property="og:url" content="https://trustscoreagent.com/reports/x402-probe-december-2026" />
+<meta name="twitter:card" content="summary" />
+<link rel="alternate" type="text/plain" title="llms.txt" href="https://api.trustscoreagent.com/llms.txt" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What two months of probing 915 paid x402 endpoints shows",
+  "datePublished": "2026-12-18",
+  "author": { "@type": "Organization", "name": "TrustScoreAgent", "url": "https://trustscoreagent.com/" },
+  "publisher": { "@type": "Organization", "name": "TrustScoreAgent", "url": "https://trustscoreagent.com/" },
+  "mainEntityOfPage": "https://trustscoreagent.com/reports/x402-probe-december-2026",
+  "isBasedOn": "https://github.com/trustscoreagent/trustscoreagent/blob/main/docs/x402-probe.md"
+}
+</script>
+<style>
+  :root {
+    --bg: #0b0e14; --panel: #11151d; --line: #1e2530; --text: #e6e9ef; --muted: #8b94a3; --accent: #5eead4;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-family: var(--mono); font-weight: 600; letter-spacing: -.02em; color: var(--text); }
+  .brand b { color: var(--accent); font-weight: 600; }
+  nav a { color: var(--muted); margin-left: 20px; font-size: 14px; }
+  .kicker { font-family: var(--mono); font-size: 13px; color: var(--accent); margin: 56px 0 12px; }
+  h1 { font-size: clamp(30px, 5.5vw, 44px); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 16px; text-wrap: balance; }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 36px; }
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 0 0 40px; }
+  .fig { background: var(--panel); padding: 18px; }
+  .fig .v { font-family: var(--mono); font-size: 28px; color: var(--accent); line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .fig .l { color: var(--muted); font-size: 14px; margin-top: 4px; }
+  h2 { font-size: 22px; letter-spacing: -.01em; margin: 44px 0 10px; text-wrap: balance; }
+  p, li { font-size: 17px; }
+  ul { padding-left: 22px; }
+  .bars { display: grid; gap: 8px; margin: 16px 0 8px; }
+  .bar { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 3.5em; gap: 10px; align-items: center; font-size: 15px; }
+  .bar .n { color: var(--muted); font-family: var(--mono); font-size: 13px; }
+  .bar .track { background: var(--line); border-radius: 4px; height: 12px; }
+  .bar .fill { background: var(--accent); height: 12px; border-radius: 4px; }
+  .bar .c { font-family: var(--mono); font-size: 13px; text-align: right; }
+  .callout { border-left: 3px solid var(--accent); background: var(--panel); padding: 16px 20px; border-radius: 0 10px 10px 0; margin: 28px 0; }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; overflow-x: auto; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; }
+  code { font-family: var(--mono); font-size: .92em; overflow-wrap: anywhere; }
+  .note { color: var(--muted); font-size: 15px; }
+  footer { border-top: 1px solid var(--line); margin-top: 72px; padding: 28px 0 56px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 520px) { .bar { grid-template-columns: 7.5em minmax(0, 1fr) 3em; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/">trust<b>score</b>agent</a>
+    <nav>
+      <a href="https://github.com/trustscoreagent/trustscoreagent/blob/main/docs/api.md">Docs</a>
+      <a href="https://github.com/trustscoreagent/trustscoreagent">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker">Report · December 18, 2026</p>
+  <h1>What two months of probing 915 paid x402 endpoints shows</h1>
+  <p class="lede">Since October 17, the TrustScoreAgent registry has probed the most-used x402 endpoints every 6 hours, without paying. The finding that matters most to an agent is not price or speed: it is how often the address it is asked to pay changes.</p>
+
+  <div class="figs">
+    <div class="fig"><div class="v">915</div><div class="l">endpoints from 452 providers</div></div>
+    <div class="fig"><div class="v">95,513</div><div class="l">unpaid observations</div></div>
+    <div class="fig"><div class="v">$0.0025</div><div class="l">median price on Base (USDC)</div></div>
+    <div class="fig"><div class="v">104</div><div class="l">endpoints that changed their payees</div></div>
+  </div>
+
+  <h2>Payees change, and an agent cannot tell why</h2>
+  <p>The payee address is what an agent signs a payment to. Over two months, 104 endpoints changed the set of networks and addresses they ask to be paid at. Most of these changes came with new networks or new prices. But 39 endpoints changed only the address, with the same networks and the same prices:</p>
+  <ul>
+    <li>22 of them belong to one provider, and all changed between two probes. That looks like a planned wallet change.</li>
+    <li>The other 17 are spread across several providers.</li>
+    <li>2 endpoints, from two other providers, rotate among several addresses at nearly every probe: 52 changes in 53 observations for one, 26 in 27 for the other.</li>
+  </ul>
+  <div class="callout">A new payee is usually routine: a wallet rotation, a new setup. It is also exactly what a hijacked endpoint looks like. An agent meeting an endpoint for the first time sees only one payment request and cannot tell the difference. A shared record of what each endpoint asked for, and when that changed, can.</div>
+
+  <h2>Calls are cheap</h2>
+  <p>On Base, the network nearly every endpoint accepts, the median price of a call is $0.0025, and 85% of prices are one cent or less. 138 endpoints changed their price at least once.</p>
+
+  <h2>Most endpoints accept several networks</h2>
+  <p>912 of the 915 endpoints answer with an x402 version 2 challenge. 434 of them (47%) accept payment on more than one network:</p>
+  <div class="bars">
+    <div class="bar"><span>Base</span><div class="track"><div class="fill" style="width:98.6%"></div></div><span class="c">902</span></div>
+    <div class="bar"><span>Solana</span><div class="track"><div class="fill" style="width:38%"></div></div><span class="c">348</span></div>
+    <div class="bar"><span>Polygon</span><div class="track"><div class="fill" style="width:19.6%"></div></div><span class="c">179</span></div>
+    <div class="bar"><span>Arbitrum</span><div class="track"><div class="fill" style="width:17.2%"></div></div><span class="c">157</span></div>
+    <div class="bar"><span>Optimism</span><div class="track"><div class="fill" style="width:8.9%"></div></div><span class="c">81</span></div>
+  </div>
+  <p class="note">Endpoints accepting each network, out of 915.</p>
+
+  <h2>Most answer fast</h2>
+  <p>The median endpoint answers the probe in 153 ms, and its slowest 5% of answers take about 290 ms. 42 endpoints have a slowest 5% above 2 seconds. The probe runs from Western Europe, so these times include the distance to each server.</p>
+
+  <h2>How this was measured</h2>
+  <p>Once a day the registry reads the public x402 Bazaar catalog and selects the endpoints with more than 10 payers in the last 30 days, at most 20 per provider and 500 in all. Every 6 hours it sends each one a request without payment, records whether the answer is a valid payment challenge, its latency, and the payment terms it offers. It holds no wallet and never pays. Every observation is a rating in a public Merkle log anchored in Bitcoin. The full method: <a href="https://github.com/trustscoreagent/trustscoreagent/blob/main/docs/x402-probe.md">docs/x402-probe.md</a>.</p>
+  <p class="note">No provider is named here: a changed payee is not evidence of wrongdoing, and the registry does not publish accusations.</p>
+
+  <h2>Check an endpoint before you pay it</h2>
+  <p>Every endpoint's current terms, when its payee last changed and how often, are public and free to query, with no key:</p>
+<pre>GET https://api.trustscoreagent.com/v1/score?service=&lt;endpoint URL&gt;</pre>
+  <p>For agents built on the x402 client SDK, the open-source plugin <a href="https://www.npmjs.com/package/@trustscoreagent/x402"><code>@trustscoreagent/x402</code></a> compares the payee of each payment with that record before anything is signed. An <a href="https://github.com/trustscoreagent/trustscoreagent/blob/main/docs/mcp.md">MCP server</a> gives the same data to Claude, Cursor and other MCP clients.</p>
+</main>
+
+<footer>
+  <div class="wrap">TrustScoreAgent · free, open reputation registry for AI microservices · <a href="/">trustscoreagent.com</a></div>
+</footer>
+</body>
+</html>
